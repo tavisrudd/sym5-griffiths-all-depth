@@ -1,0 +1,98 @@
+{
+  "altman-kleiman": {
+    "citation": "AltmanKleiman",
+    "conventions": [
+      {
+        "aspect": "Smoothness",
+        "matched": "Applied to the smooth cubic threefold V_s over O = Z_43[sqrt(w)] certified by Groebner basis smoothness modulo 43.",
+        "requirement": "Smooth projective cubic threefold over a base scheme S."
+      }
+    ],
+    "pinpoint": "Theorem 1.10 (smoothness of the Fano scheme of lines of a smooth cubic threefold)",
+    "used": "Smoothness of the Fano scheme F(V_s) over O = Z_43[sqrt(w)] in Proposition prop:spec43."
+  },
+  "bloch-kato": {
+    "citation": "BlochKato",
+    "conventions": [
+      {
+        "aspect": "Local conditions",
+        "matched": "Used for V = Sym^{2m+1}(V_ell(E))(-m) over finite extensions L/Q; base-change compatibility gives H^1_f(K, V tensor W) = Hom_{G_K}(W^v, Sel_k(V)) and H^1_e = H^1_f = H^1_g when D_cris(V)^{phi=1} = 0.",
+        "requirement": "De Rham / crystalline Q_ell-representation of G_F with Bloch-Kato local conditions."
+      }
+    ],
+    "pinpoint": "Section 3 and Corollary 3.8.4",
+    "used": "Definition of H^1_f, finite Galois descent, and equality H^1_e = H^1_f = H^1_g in Theorems thm:amplification, thm:local-bk, and thm:all-depth."
+  },
+  "cremona-176c2": {
+    "citation": "Cremona",
+    "conventions": [
+      {
+        "aspect": "Labeling",
+        "matched": "Elliptic curve E/Q: y^2 = x^3 - x^2 - 77x + 289 of conductor 176 (Cremona label 176c2), matching FanoSelmer and GriffithsTower.",
+        "requirement": "Standard Cremona elliptic-curve tables."
+      }
+    ],
+    "pinpoint": "Table 1 (conductor 176, curve 176c2)",
+    "used": "Identifies the base curve E = 176c2 in Theorem thm:all-depth."
+  },
+  "fano-selmer-trace": {
+    "citation": "FanoSelmer",
+    "conventions": [
+      {
+        "aspect": "Labeling and trace normalization",
+        "matched": "Uses the identical label order (inf, 0, 1, 4, 2, 3), star basis x_i <-> e_i - e_5, class representatives h_2, h_5, h_5', h_3, and incidence maps f_{ij} = f_{45} o g^{-1} with unit-scale factor 8.",
+        "requirement": "Admissible marked smooth cubic threefold V_s with good reduction at p and nonsingular R_t."
+      }
+    ],
+    "pinpoint": "Section 2 and Theorem 3.2(3) (v0.6.0, DOI 10.5281/zenodo.24851864)",
+    "used": "Fano-surface cycle construction and fixed-line mod-ell trace functional (H3) in Propositions prop:spec43, prop:functional43 and Theorem thm:all-depth."
+  },
+  "griffiths-tower-model": {
+    "citation": "GriffithsTower",
+    "conventions": [
+      {
+        "aspect": "Modular recurrence and transport",
+        "matched": "Uses the exact nonbacktracking 3-isogeny cubic g_t(U), initial parameter w = -729/11 (forward) and z = -11 (reverse), full mod-3 Borel image H_n, and edge transport product Delta_v.",
+        "requirement": "3-isogeny tower of E = 176c2 with full mod-3 Borel Galois image."
+      }
+    ],
+    "pinpoint": "Sections 3 and 4 (DOI 10.5281/zenodo.24886193)",
+    "used": "Path-group structure (H1) and transport squareclass formula (H2) in Propositions prop:degree, prop:twosided-groups and Theorem thm:all-depth."
+  },
+  "nekovar-geometricity": {
+    "citation": "Nekovar",
+    "conventions": [
+      {
+        "aspect": "Local condition above ell",
+        "matched": "Applied to the 17-adic Abel-Jacobi image of homologically trivial codimension-three cycles on E^5 over P_n, placing the image in H^1_g = H^1_f at places dividing 17.",
+        "requirement": "Smooth projective variety over a number field and homologically trivial algebraic cycle."
+      }
+    ],
+    "pinpoint": "Theorem 3.1 (geometricity of p-adic Abel-Jacobi classes)",
+    "used": "Shows that AJ_17(Z_{v_0}) satisfies the Bloch-Kato local condition at places dividing 17 in Theorem thm:all-depth."
+  },
+  "kohel-volcano": {
+    "citation": "Kohel",
+    "conventions": [
+      {
+        "aspect": "Ordinary isogeny volcano",
+        "matched": "Applied to ordinary prime-to-p 3-isogeny graphs of E' with no special vertices (j != 0, 1728) at p in {17, 43, 107}.",
+        "requirement": "Ordinary elliptic curve over F_p and prime ell != p."
+      }
+    ],
+    "pinpoint": "Section 4.2 (structure of ordinary ell-isogeny volcanoes, ascending/horizontal/descending edges)",
+    "used": "Shows every nonbacktracking 3-isogeny path between F_p-rational endpoints w and 5 consists of F_p-rational edges in Lemma lem:endpoint."
+  },
+  "griffiths-schoen": {
+    "citation": "Schoen",
+    "conventions": [
+      {
+        "aspect": "Hodge coniveau",
+        "matched": "Applied to the irreducible level-5 Hodge structure Sym^5 H^1(E) for non-CM E = 176c2, which has nonzero (5, 0) part and meets Hodge coniveau >= 2 trivially.",
+        "requirement": "Smooth projective variety over a number field with non-CM elliptic factor."
+      }
+    ],
+    "pinpoint": "Section 1 (vanishing of projected Abel-Jacobi on algebraically trivial cycles via Hodge coniveau)",
+    "used": "Shows AJ_17 factors through Griff^3(E^5_{Qbar})_Q^{Sym^5} in Theorem thm:all-depth."
+  }
+}
