@@ -16,11 +16,11 @@ The 17-adic Abel–Jacobi map embeds every $`U_n`$ into the direct limit of Bloc
 
 | Claim | Status | How to check |
 | --- | --- | --- |
-| All-depth Kummer rank $`3^n`$, exact groups $`C_2^{3^n} \rtimes H_n`$, opposite-parity and depths `(3, 6, 9, 12)` joint rank `551,880` | finite-state certificates at 17, 43, 107 + independent midpoint resultants (60 pairs) | `make check` (< 30 s) |
+| All-depth Kummer rank $`3^n`$, exact groups $`C_2^{3^n} \rtimes H_n`$, opposite-parity and depths `(3, 6, 9, 12)` joint rank `551,880` | periodic walks at 17, 43, 107 and four-layer witnesses including 7057 and 479533. Independent midpoint checks at depths 1–12 for all five primes | `make check` (< 30 s) |
 | Two-sided reverse-orientation squareclass rank $`2 \cdot 3^n`$ at odd depths | exact finite-state periodic certificates | `make check` |
-| Unique period-one prime 43, local order 17, mod-17 tensor functional `r_2 + 14 r_3 + 3 r_4 + 10 r_5` | exact SymPy determinants + two independent contraction implementations | `make check` |
+| Period-one prime 43, coefficient prime 17, local order 17, mod-17 tensor functional `r_2 + 14 r_3 + 3 r_4 + 10 r_5` | exact SymPy determinants + two independent contraction implementations | `make check` |
 | Nonsplit specialization compatibility over ℤ₄₃[√8], `a(8)b(8) = 12^2 (mod 43)`, smoothness of $`V_s`$ over 𝔽₄₃² | exact symbolic identities, unit norms, Gröbner smoothness across all 5 charts | `make check` |
-| Fixed-line sums over 𝔽₄₃² (`r = (9, 1, 8, 9, 0)` mod 17, normalized `4`, scaled `15`, `0/300` mismatches) | C/OpenMP at `±s` (`fano_enum.c`) + independent Rust at `+s` (`fano_verify_rs.rs`) | `make detector-c` (~3.5 min), `make detector-rust` (~4.5 min) |
+| Fixed-line sums over 𝔽₄₃² (`r = (9, 1, 8, 9, 0)` mod 17, normalized `4`, scaled `15`, `0/300` mismatches) | C/OpenMP for the identity at `+s` and nonidentity classes at `±s` (`fano_enum.c`) + independent Rust for nonidentity classes at `+s` (`fano_verify_rs.rs`) | `make detector-c` (~3.5 min), `make detector-rust` (~4.5 min) |
 | Statement map, import and evidence registries, ledes, disclosures, vocabulary | source consistency only, no mathematics | `make check` |
 
 Run from this directory (Python 3.10+ with NumPy and SymPy for `make check`; GCC with OpenMP for `make detector-c`; Rust `rustc` for `make detector-rust`):

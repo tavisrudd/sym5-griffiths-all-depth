@@ -57,7 +57,7 @@ Let $E/\Q$ be the non-CM elliptic curve of conductor $176$ with Cremona label $1
 
 The rational Griffiths group $\Griff^3(E^5_{\Qbar})_{\Q}$ consists of homologically trivial codimension-three algebraic cycles on $E^5_{\Qbar}$ modulo algebraic equivalence. We study its symmetric-fifth summand $\Griff^3(E^5_{\Qbar})_{\Q}^{\Sym^5}$, cut out by the Koszul-signed correspondence projector $\Pi_{\Sym^5} = \frac{1}{120} \sum_{\sigma \in S_5} \operatorname{sgn}(\sigma) \Gamma_\sigma \circ \pi_1^{\times 5}$ on $E^5$, which selects $\Sym^5 H^1(E) \subset H^5(E^5)$.
 
-For any prime $\ell$, write $T_\ell = \Sym^5 T_\ell(E)(-2)$ and $V_\ell = T_\ell \otimes_{\Z_\ell} \Q_\ell$ for the Tate self-dual ($V_\ell^\vee(1) \simeq V_\ell$) covariant symmetric-fifth Tate module, and $\Hf(L, V_\ell)$ for the Bloch--Kato Selmer group over a finite extension $L/\Q$. In \emph{Induced Galois Representations in the Symmetric-Fifth Griffiths Group of an Elliptic Curve} \cite{GriffithsTower}, transporting a Fano-surface cycle along the $3$-isogeny tower of $E$ produced a subrepresentation $\Q \oplus \bigoplus_{j \ge 1} U_{3j} \hookrightarrow \Griff^3(E^5_{\Qbar})_{\Q}^{\Sym^5}$ indexed by depths divisible by $3$. Here we remove the divisibility restriction and realize every depth $n \ge 1$, conditional on the three imported inputs \textup{(H1)--(H3)} summarized in Section~\ref{sec:inputs}.
+For any prime $\ell$, write $T_\ell = \Sym^5 T_\ell(E)(-2)$ and $V_\ell = T_\ell \otimes_{\Z_\ell} \Q_\ell$ for the Tate self-dual ($V_\ell^\vee(1) \simeq V_\ell$) covariant symmetric-fifth Tate module, and $\Hf(L, V_\ell)$ for the Bloch--Kato Selmer group over a finite extension $L/\Q$. In \emph{Induced Galois Representations in the Symmetric-Fifth Griffiths Group of an Elliptic Curve} \cite{GriffithsTower}, transporting a Fano-surface cycle along the $3$-isogeny tower of $E$ produced a subrepresentation $\Q \oplus \bigoplus_{j \ge 1} U_{3j} \hookrightarrow \Griff^3(E^5_{\Qbar})_{\Q}^{\Sym^5}$ indexed by depths divisible by $3$. Here we remove the divisibility restriction and realize every depth $n \ge 1$, conditional on the three imported inputs \textup{(H1)--(H3)} summarized in Section~\ref{sec:inputs}. At depth $n$ choose a path $v$, write $K_n=K_v$ for its parameter field and let $\varepsilon_n$ be the quadratic character of $G_{K_n}$ attached to the transport squareclass $\Delta_v$ of \eqref{eq:delta-prod}.
 
 \begin{theorem}[All-depth Griffiths embedding and $17$-adic Selmer growth]\label{thm:all-depth}
 \coverage{absent}
@@ -76,11 +76,11 @@ Assume inputs \textup{(H1)--(H3)} of Section~\ref{sec:inputs} for $E = 176\mathr
 
 The period-three restriction in \cite{GriffithsTower} came from two separate bottlenecks. Geometrically, the $7$-adic Fano detector at $p = 23$ returned to the starting modular parameter $w = -729/11$ only every third step. Arithmetically, sibling-branch Frobenius traces at $23$ separated the $3^n$ quadratic transport characters only when $3 \mid n$.
 
-We remove both bottlenecks independently. On the geometric side, $w \equiv 8 \pmod{43}$ is a fixed point of the forward $3$-isogeny correspondence modulo $43$, so a single residue-field detector over $\F_{43^2}$ serves every depth $n \ge 1$. Two local checks make this one-step return usable: Frobenius acts trivially on the cyclic order-$17$ local target $H^1(\F_{43^2}, T_{17})$, so averaging over the two conjugate markings (the half-trace) preserves nonvanishing; and the local transport edge product at $t \equiv 8 \pmod{43}$ is a square modulo $43$, so the quadratic transport extension splits completely at $43$ at every depth without sign cancellation. On the arithmetic side, Kohel's structure theorem for ordinary isogeny volcanoes (graphs of prime-to-$p$ isogenies of ordinary elliptic curves over $\overline{\F}_p$) forces every path between the $\F_p$-rational endpoints $w$ and $5$ to remain $\F_p$-rational; tracking lifted path multiplicities modulo $p^2$ therefore becomes an eventually periodic finite-state machine, allowing finitely many checks at $17$, $43$, and $107$ to separate all $3^n$ transport squareclasses (full Kummer independence) at every depth $n \ge 1$.
+We remove both bottlenecks independently. On the geometric side, $w \equiv 8 \pmod{43}$ is a fixed point of the forward $3$-isogeny correspondence modulo $43$, so a single residue-field detector over $\F_{43^2}$ serves every depth $n \ge 1$. Two local checks make this one-step return usable: Frobenius acts trivially on the cyclic order-$17$ local target $H^1(\F_{43^2}, T_{17})$, so averaging over the two conjugate markings (the half-trace) preserves nonvanishing; and the local transport edge product at $t \equiv 8 \pmod{43}$ is a square modulo $43$, so the quadratic transport extension splits at the place over $43$ selected by this returning path at every depth without sign cancellation. On the arithmetic side, Kohel's structure theorem for ordinary isogeny volcanoes (graphs of prime-to-$p$ isogenies of ordinary elliptic curves over $\overline{\F}_p$) forces every path between the $\F_p$-rational endpoints $w$ and $5$ to remain $\F_p$-rational; tracking lifted path multiplicities modulo $p^2$ therefore becomes an eventually periodic finite-state machine, allowing finitely many checks at $17$, $43$, and $107$ to separate all $3^n$ transport squareclasses (full Kummer independence) at every depth $n \ge 1$.
 
-A first-pass reader may retain Theorem~\ref{thm:all-kummer} (all-depth Kummer independence) and Theorem~\ref{thm:detector43} (nonvanishing of the $43$-adic detector), skipping the fixed-line enumeration algorithm and Table~\ref{tab:det43} on an initial reading. Section~\ref{sec:selmer} combines these inputs with standard Bloch--Kato comparison lemmas to prove Theorem~\ref{thm:all-depth} and records minimal-degree Selmer subfields in Corollary~\ref{cor:optimal-degrees}. Section~\ref{sec:twosided} establishes a two-sided reverse-orientation squareclass rank of $2 \cdot 3^n$ at every odd depth (an arithmetic result only; no Griffiths-group realization is claimed for the reverse orientation).
+A first-pass reader may retain Theorem~\ref{thm:all-kummer} (all-depth Kummer independence) and Theorem~\ref{thm:detector43} (nonvanishing of the $17$-adic detector at $43$), skipping the fixed-line enumeration algorithm and Table~\ref{tab:det43} on an initial reading. Section~\ref{sec:selmer} combines these inputs with standard Bloch--Kato comparison lemmas to prove Theorem~\ref{thm:all-depth} and records minimal-degree Selmer subfields in Corollary~\ref{cor:optimal-degrees}. Section~\ref{sec:twosided} establishes a two-sided reverse-orientation squareclass rank of $2 \cdot 3^n$ at every odd depth (an arithmetic result only; no Griffiths-group realization is claimed for the reverse orientation).
 
-Six statements in this paper rest on computer-assisted checks recorded in Appendix~\ref{app:verification}: the finite-state Kummer certificates in Theorems~\ref{thm:all-kummer}, \ref{thm:pair}, and \ref{thm:twosided}; the Gröbner smoothness and unit-norm checks in Proposition~\ref{prop:spec43}; the mod-$17$ tensor contraction in Proposition~\ref{prop:functional43}; and the exhaustive fixed-line enumeration in Proposition~\ref{prop:fixed-lines-43}. All other deductions are proved in the text.
+The proofs use computer-assisted checks recorded in Appendix~\ref{app:verification}: the finite-state Kummer certificates in Theorems~\ref{thm:all-kummer}, \ref{thm:pair}, and \ref{thm:twosided}; the determinants in Lemma~\ref{lem:local43}, the Gröbner smoothness and unit-norm checks in Proposition~\ref{prop:spec43}; the mod-$17$ tensor contraction in Proposition~\ref{prop:functional43}; and the exhaustive fixed-line enumeration in Proposition~\ref{prop:fixed-lines-43}. All other deductions are proved in the text.
 
 \subsection{Stated imported inputs}\label{sec:inputs}
 
@@ -118,7 +118,16 @@ Under \textup{(H1)}, for every $n \ge 1$ the group $H_n = \Gal(S_n/\Q)$ acts fai
 \begin{proof}
 By (H1), $\Gal(M_n/\Q)$ is the full inverse image $B_{n+1} \le \GL_2(\Z/3^{n+1}\Z)$ of the mod-$3$ upper-triangular Borel subgroup (order $12$). Because the kernel of $\GL_2(\Z/3^{n+1}\Z) \to \GL_2(\F_3)$ has order $3^{4n}$, we have $[M_n : \Q] = 12 \cdot 3^{4n}$.
 
-Choose a $\Z/3^{n+1}\Z$-basis $(e_1, e_2)$ of $E'[3^{n+1}]$ such that $\ker \phi_0 = \langle 3^n e_1 \rangle$. In this basis, $B_{n+1}$ consists of matrices $\bigl(\begin{smallmatrix} a & b \\ 3c & d \end{smallmatrix}\bigr)$ with $a, d \in (\Z/3^{n+1}\Z)^\times$ and $b, c \in \Z/3^{n+1}\Z$. The $3^n$ nonbacktracking depth-$n$ paths correspond to the cyclic subgroups of order $3^{n+1}$ in $E'[3^{n+1}]$ containing $\ker \phi_0$, namely $\langle (x, 1) \rangle$ with $x \in \Z/3^n\Z$. The induced action of $B_{n+1}$ is the fractional linear action $x \mapsto (ax + b)/(3cx + d) \pmod{3^n}$, which factors through the preimage $H_n \le \PGL_2(\Z/3^n\Z)$ of the mod-$3$ Borel subgroup of $\PGL_2(\F_3)$ (order $6$). The reduction kernel in $\PGL_2(\Z/3^n\Z)$ has order $3^{3(n-1)}$, so $|H_n| = 6 \cdot 3^{3n-3} = 2 \cdot 3^{3n-2}$ and $H_n$ acts transitively on $\Z/3^n\Z$.
+Choose a basis $(e_1,e_2)$ of $T_3(E')$ with $\ker\phi_0$ spanned by $e_1$ modulo $3$. By (H1), a path specifies a cyclic subgroup of $E'[3^{n+1}]$ of order $3^{n+1}$ containing $\ker\phi_0$, and conversely. A primitive generator reduces to the first line, so scaling its first coordinate to $1$ gives a unique column $(1,3x)^{\mathsf T}$ with $x\in\Z/3^n\Z$. Thus
+\[
+ g=\begin{pmatrix}a&b\\3c&d\end{pmatrix}\in B_{n+1}
+ \quad\Longrightarrow\quad
+ g\binom{1}{3x}=\binom{a+3bx}{3(c+dx)},\qquad
+ x\longmapsto\frac{c+dx}{a+3bx}\pmod{3^n}.
+\]
+The denominator is a unit. Taking $a=d=1$ and $b=0$ gives all translations, so the action is transitive. In particular, at $n=1$ the choice $c=1$ cycles the three paths.
+
+The action is given by the matrices $\bigl(\begin{smallmatrix}d&c\\3b&a\end{smallmatrix}\bigr)$, which represent the full inverse image of the mod-$3$ Borel in $\PGL_2(\Z/3^n\Z)$. Fixing $0,1,-1$ forces $c=0$ and $d-a=\pm 3b$ for both signs modulo $3^n$. Since $2$ is a unit, this makes the projective matrix scalar, so the action of this projective group is faithful. Normalizing $a=1$ leaves $3^n$ choices for $c$, $2\cdot3^{n-1}$ for $d$ and $3^{n-1}$ for $3b$. The path parameters determine the subgroup equivariantly, so the fixed field of the action kernel is the compositum of all conjugates of $K_v$, namely $S_n\subset M_n$. Hence $H_n$ is this permutation group of order $2\cdot3^{3n-2}$.
 \end{proof}
 
 \subsection{Coordinate valuation witnesses and volcano rationality}
@@ -147,13 +156,22 @@ Let $p \nmid 2 \cdot 3 \cdot 5 \cdot 7 \cdot 11$ be an ordinary prime for $E'$ w
 \end{enumerate}
 \end{lemma}
 \begin{proof}
-Because $w = -729/11 \in \Z_p$ and \eqref{eq:g-cubic} is monic in $U$, induction on $j$ shows that every $t_j$ is $p$-integral. In the product \eqref{eq:delta-prod}, the factors $(t_j - 5)$ combine as
+Both $w$ and the reverse starting parameter $z=-11$ are $p$-adic units. For a unit $t$, the monic cubic \eqref{eq:g-cubic} has unit constant term, so every root is a unit. This holds along every path in either direction, even when its reduction is not rational over $\F_p$. The two vertex invariants of an edge with parameter $t$ satisfy \cite[eq.~(5)]{GriffithsTower}
+\[
+\begin{aligned}
+ J_3(t)&=\frac{(t+27)(t+3)^3}{t}
+       =1728+\frac{(t^2+18t-27)^2}{t},\\
+ J_1(t)&=\frac{(t+27)(t+243)^3}{t^3}
+       =1728+\frac{(t^2-486t-19683)^2}{t^3}.
+\end{aligned}
+\]
+Thus a vanishing auxiliary factor would give a vertex with $j=0$ or $1728$ in the reduction, excluded by hypothesis. In the product \eqref{eq:delta-prod}, the factors $(t_j - 5)$ combine as
 \[
 (w - 5) \cdot \left(\prod_{j=1}^{n-1} (t_j - 5)^2\right) \cdot (t_n - 5).
 \]
-Since $w - 5 = -784/11 = -2^4 \cdot 7^2 / 11$ is a $p$-adic unit for $p \nmid 2 \cdot 7 \cdot 11$, its valuation is $0$, the interior squares have even valuation, and the auxiliary factors are units by hypothesis; hence $v_p(\Delta_v) \equiv v_p(t_n - 5) \pmod{2}$.
+Since $w - 5 = -784/11 = -2^4 \cdot 7^2 / 11$ is a $p$-adic unit for $p \nmid 2 \cdot 7 \cdot 11$, its valuation is $0$, the interior squares have even valuation, and the auxiliary factors are units by nonspeciality; hence $v_p(\Delta_v) \equiv v_p(t_n - 5) \pmod{2}$.
 
-For (2), we apply Kohel's structure theorem for ordinary $3$-isogeny volcanoes \cite[Section 4.2]{Kohel}. At an ordinary nonspecial $\F_p$-rational vertex, the unique ascending $3$-isogeny (when below the surface) is Galois-stable, and every horizontal $3$-isogeny corresponds to a norm-$3$ ideal of the commutative endomorphism ring, whose endomorphisms are all $\F_p$-rational; thus every ascending and horizontal edge out of an $\F_p$-rational vertex is $\F_p$-rational. In any nonbacktracking path on a volcano, once an edge descends, the only ascending edge at its target is the forbidden reverse edge and there are no horizontal edges below the surface, so every subsequent edge descends. The path therefore splits into an ascending-and-horizontal prefix (rational inductively forward from the $\F_p$-rational edge $w$) followed by a descending suffix (whose reversal consists of ascending edges, rational inductively backward from the $\F_p$-rational edge $5$). At each ordinary nonspecial vertex, the four $3$-isogenies correspond to four distinct roots of the modular quartic, so $g_t'(U)$ is a $p$-adic unit at every root and Hensel's lemma lifts each $\F_p$-rational path uniquely to $\Q_p$.
+For (2), we apply Kohel's structure theorem for ordinary $3$-isogeny volcanoes \cite[Section 4.2]{Kohel}. At an ordinary nonspecial $\F_p$-rational vertex, the unique ascending $3$-isogeny (when below the surface) is Galois-stable, and every horizontal $3$-isogeny corresponds to a norm-$3$ ideal of the commutative endomorphism ring, whose endomorphisms are all $\F_p$-rational; thus every ascending and horizontal edge out of an $\F_p$-rational vertex is $\F_p$-rational. In any nonbacktracking path on a volcano, once an edge descends, the only ascending edge at its target is the forbidden reverse edge and there are no horizontal edges below the surface, so every subsequent edge descends. The path therefore splits into an ascending-and-horizontal prefix (rational inductively forward from the $\F_p$-rational edge $w$) followed by a descending suffix (whose reversal consists of ascending edges, rational inductively backward from the $\F_p$-rational edge $5$). At each ordinary nonspecial vertex, the four $3$-isogenies correspond to four distinct roots of the parameter quartic $(U+27)(U+243)^3-jU^3$ for the common vertex invariant $j$ (the map $J_1$ branches only over $0,1728,\infty$ by the formulas above), so $g_t'(U)$ is a $p$-adic unit at every root and Hensel's lemma lifts each $\F_p$-rational path uniquely to $\Q_p$.
 \end{proof}
 
 Define the finite state $A_p(n)$ to be the multiset of terminal parameters $t_n \bmod p^2$ (recording exact path multiplicities, which may grow) reached by all $\F_p$-rational nonbacktracking paths of length $n$ starting from $A_p(0) = \{w \bmod p^2\}$. At each step, because the coefficients of $g_t(U)$ depend only on $t \bmod p^2$ and $g_t'(u) \in \F_p^\times$, each $t \in A_p(n)$ spawns a well-defined successor $u^* = u - g_t(u) g_t'(u)^{-1} \pmod{p^2}$ for each root $u \in \F_p$ of $g_t(U) \equiv 0 \pmod{p}$, with the same multiplicity. Exact repetition of the entire multiset $A_p(n_0 + T) = A_p(n_0)$ therefore proves periodicity $A_p(n + T) = A_p(n)$ for all $n \ge n_0$. By Lemma~\ref{lem:endpoint}, if $A_p(n)$ contains exactly one path (multiplicity $1$) with $t_n \equiv 5 \pmod{p}$ and that lifted value satisfies $t_n \not\equiv 5 \pmod{p^2}$ (certifying $v_p(t_n - 5) = 1$), then $p$ has status one at depth $n$; if no path satisfies $t_n \equiv 5 \pmod{p}$, then $p$ has status absent.
@@ -186,7 +204,7 @@ Assume \textup{(H1)} and \textup{(H2)}. For every integer $n \ge 1$ and every $N
 \]
 \end{theorem}
 \begin{proof}
-Exhaustive enumeration of $A_p(n)$ modulo $p^2$ until exact multiset repetition (Table~\ref{tab:witnesses}; independently cross-checked by midpoint resultants modulo $p^2$ on $60$ prime--depth pairs, see Appendix~\ref{app:verification}) verifies that no auxiliary factor of $a, b$ vanishes modulo $p$ and that every status-one hit satisfies $v_p(t_n - 5) = 1$. Every integer $n \ge 1$ falls into one of three cases: even $n$ is covered by $p = 43$ (since $n \not\equiv 7 \pmod{14}$); odd $n \not\equiv 5 \pmod{16}$ is covered by $p = 17$; and odd $n \equiv 5 \pmod{16}$ is covered by $p = 107$ (since $n \equiv 5 \pmod{8}$). Proposition~\ref{prop:one} therefore yields full rank $3^n$ at every $n \ge 1$.
+Lemma~\ref{lem:endpoint} and the nonspeciality check in Table~\ref{tab:witnesses} rule out auxiliary zeros on all paths and reduce the search for $t_n\equiv5$ to rational paths modulo $p$. Exhaustive enumeration of $A_p(n)$ modulo $p^2$ until exact multiset repetition (Table~\ref{tab:witnesses}; independently cross-checked by midpoint resultants modulo $p^2$ at depths $1$ through $12$ for each of five primes, see Appendix~\ref{app:verification}) verifies that every status-one hit satisfies $v_p(t_n - 5) = 1$. Every integer $n \ge 1$ falls into one of three cases: even $n$ is covered by $p = 43$ (since $n \not\equiv 7 \pmod{14}$); odd $n \not\equiv 5 \pmod{16}$ is covered by $p = 17$; and odd $n \equiv 5 \pmod{16}$ is covered by $p = 107$ (since $n \equiv 5 \pmod{8}$). Proposition~\ref{prop:one} therefore yields full rank $3^n$ at every $n \ge 1$.
 \end{proof}
 
 \begin{corollary}[Exact signed-permutation Galois groups]\label{cor:groups}
@@ -227,7 +245,7 @@ For (1), eliminate the odd layer first using $p = 17$ (when the odd depth is $\n
 
 \section{The period-one Fano detector at $p = 43$}\label{sec:detector43}
 
-Because $w = -729/11 \equiv 8 \pmod{43}$ is a nonsquare in $\F_{43}$, the Fano marking $s^2 = w$ requires the quadratic residue extension $\F_{43^2}/\F_{43}$. To obtain a nonzero $17$-adic Abel--Jacobi class at every depth $n \ge 1$, we must verify three things: the transport squareclass $\Delta_{v_0}$ splits locally in $\Q_{43}^{\times 2}$ so no local sign cancellation occurs (Proposition~\ref{prop:return43}); the half-trace over $\F_{43^2}$ retains the local class without loss (Lemma~\ref{lem:local43}); and the characteristic-zero incidence maps specialize cleanly over $\Z_{43}[\sqrt{t_n}]$ (Proposition~\ref{prop:spec43}).
+Here the residue characteristic is $43$ and the coefficient prime is $\ell=17$. Because $w = -729/11 \equiv 8 \pmod{43}$ is a nonsquare in $\F_{43}$, the Fano marking $s^2 = w$ requires the quadratic residue extension $\F_{43^2}/\F_{43}$. To obtain a nonzero $17$-adic Abel--Jacobi class at every depth $n \ge 1$, we must verify three things: the transport squareclass $\Delta_{v_0}$ splits locally in $\Q_{43}^{\times 2}$ so no local sign cancellation occurs (Proposition~\ref{prop:return43}); the half-trace over $\F_{43^2}$ retains the local class without loss (Lemma~\ref{lem:local43}); and the characteristic-zero incidence maps specialize cleanly over $\Z_{43}[\sqrt{t_n}]$ (Proposition~\ref{prop:spec43}).
 
 \subsection{Unique period-one return, local splitting, and local target}
 
@@ -266,7 +284,7 @@ Let $t_n \in \Z_{43}$ satisfy $t_n \equiv 8 \pmod{43}$ (such as $t_0 = w$ or any
 \begin{itemize}
 \item \emph{Cubic and coordinates.} In the hyperplane $H_{\mathrm{hyp}} = \{\sum_{j=0}^5 X_j = 0\} \subset \mathbf{P}^5$ indexed by $(\infty, 0, 1, 4, 2, 3)$, the marked cubic threefold is $V_{s_n} : \sum_{j=0}^5 X_j^3 + \theta \sum_{\tau \in \mathcal{O}_3} \prod_{j \in \tau} X_j = 0$, where $\mathcal{O}_3$ is the $A_5$-orbit of $\{\infty, 0, 1\}$ and $\theta = 6/(s_n - 1)$.
 \item \emph{Projection and genus-$2$ cover.} In linear coordinates $(a, b, x, y, w_{\mathrm{c}})$ with $X = (a+x, a-x, b+y, b-y, -a-b+w_{\mathrm{c}}, -a-b-w_{\mathrm{c}})$, projecting from the line $\ell_0 = \{a = b = x = 0\}$ to $\mathbf{P}^2_{[a:b:x]}$ gives a conic bundle whose discriminant factors through the smooth residual conic $Q_0 : L_y L_w - \theta^2 x^2 = 0$, where $L_y = \theta a + (\theta + 3)b$ and $L_w = -(\theta + 3)a - 3b$ (with determinant $\theta^2 m_s^2 / 4$, $m_s = \theta^2 + 3\theta + 9$). Normalizing $L_w = 1$ yields the genus-$2$ double cover $D_{s_n} : r^2 = \Phi_{s_n}(u^2)$, where $\Phi_{s_n}(v) = \alpha v^3 + \beta v^2 + \gamma v + \delta$.
-\item \emph{Elliptic quotient and transport.} The double cover maps to the root elliptic curve $R_{t_n} : y^2 = x^3 + A(t_n)x + B(t_n)$ via $\rho_{s_n}(u, r) = (k_s^2(\alpha u^2 + \beta/3),\, k_s^3 \alpha r)$ with $k_s = 18(s_n^2 + 3)/(s_n - 1)$. On a line $\Lambda \subset V_{s_n}$ meeting $Q_0$ transversely at two points with $L_w \neq 0$, $f_{45}(\Lambda) = \rho_{s_n}(D_1) + \rho_{s_n}(D_2) \in R_{t_n}$. At $t_0 = w$, the transport isomorphism $\kappa = \kappa_0 \circ \kappa_w : R_w \xrightarrow{\sim} E$ has scaling $c_\kappa = -21/11$ and denominators $576$ and $13824$.
+\item \emph{Elliptic quotient and transport.} The double cover maps to the root elliptic curve $R_{t_n} : y^2 = x^3 + A(t_n)x + B(t_n)$ via $\rho_{s_n}(u, r) = (k_s^2(\alpha u^2 + \beta/3),\, k_s^3 \alpha r)$ with $k_s = 18(s_n^2 + 3)/(s_n - 1)$. On a line $\Lambda \subset V_{s_n}$ whose projection meets $Q_0$ transversely at two points with $L_w \neq 0$, $f_{45}(\Lambda) = \rho_{s_n}(D_1) + \rho_{s_n}(D_2) \in R_{t_n}$. At $t_0 = w$, the transport isomorphism $\kappa = \kappa_0 \circ \kappa_w : R_w \xrightarrow{\sim} E$ has scaling $c_\kappa = -21/11$ and denominators $576$ and $13824$.
 \end{itemize}
 
 \begin{proposition}[Nonsplit specialization compatibility at $p = 43$]\label{prop:spec43}
@@ -277,7 +295,7 @@ For any $t_n \in \Z_{43}$ with $t_n \equiv 8 \pmod{43}$ and $\mathcal{O} = \Z_{4
 \begin{enumerate}
 \item Every scalar denominator and discriminant in the cubic decomposition, residual conic $Q_0$, genus-$2$ curve $D_{s_n}$, root curve $R_{t_n}$, morphism $\rho_{s_n}$, and (at $t_0 = w$) transport isomorphism $\kappa$ is a unit in $\mathcal{O}^\times$.
 \item The marked cubic $\mathcal{V}_{s_n} \subset \mathbf{P}^4_{\mathcal{O}}$ is smooth over $\mathcal{O}$, and its Fano scheme of lines $\mathcal{F}(\mathcal{V}_{s_n})$ is a smooth projective surface over $\mathcal{O}$ whose special fiber depends only on the residue $s \equiv \pm\sqrt{8} \pmod{43}$.
-\item Let $\mathcal{U}_{45} \subset \mathcal{F}(\mathcal{V}_{s_n})$ be the relative Zariski open locus of lines missing $\ell_0$, meeting $Q_0$ transversely, and satisfying $L_w \neq 0$ at both intersection points. Then the special fiber $\mathcal{U}_{45, \F_{43^2}}$ is nonempty, $f_{45}$ extends uniquely to a morphism $\tilde{f}_{45} : \mathcal{F}(\mathcal{V}_{s_n}) \to \mathcal{R}_{t_n}$ of smooth $\mathcal{O}$-schemes agreeing with the characteristic-zero incidence formula on $\mathcal{U}_{45}$, the triangle identity $\tilde{f}_{ij} + \tilde{f}_{jk} + \tilde{f}_{ki} \in \mathcal{R}_{t_n}[2]$ persists on the special fiber, and at $t_0 = w$ the map $\kappa$ extends to an isomorphism of Néron models $\mathcal{R}_w \xrightarrow{\sim} \mathcal{E}$ over $\Z_{43}$.
+\item Let $\mathcal{U}_{45} \subset \mathcal{F}(\mathcal{V}_{s_n})$ be the relative Zariski open locus of lines missing $\ell_0$ whose projections meet $Q_0$ transversely with $L_w \neq 0$ at both intersection points. Then the special fiber $\mathcal{U}_{45, \F_{43^2}}$ is nonempty, $f_{45}$ extends uniquely to a morphism $\tilde{f}_{45} : \mathcal{F}(\mathcal{V}_{s_n}) \to \mathcal{R}_{t_n}$ of smooth $\mathcal{O}$-schemes agreeing with the characteristic-zero incidence formula on $\mathcal{U}_{45}$, the triangle identity $\tilde{f}_{ij} + \tilde{f}_{jk} + \tilde{f}_{ki} \in \mathcal{R}_{t_n}[2]$ persists on the special fiber, and at $t_0 = w$ the map $\kappa$ extends to an isomorphism of Néron models $\mathcal{R}_w \xrightarrow{\sim} \mathcal{E}$ over $\Z_{43}$.
 \end{enumerate}
 \end{proposition}
 \begin{proof}
@@ -290,16 +308,39 @@ N(\alpha) = N(\delta) = N(\Delta(\Phi_s)) = 36,\qquad \Delta(R_8) \equiv 8,\quad
 \]
 and $43 \nmid 2 \cdot 3 \cdot 11 \cdot 576 \cdot 13824$. For (2), a Gröbner basis computation over $\F_{43}[s]/(s^2 - 8)$ confirms that the homogeneous Jacobian ideal of $V_{s, \F_{43^2}}$ generates the unit ideal on all five affine charts $\{x_i = 1\}$; hence $\mathcal{V}_{s_n}$ is smooth over $\mathcal{O}$, and $\mathcal{F}(\mathcal{V}_{s_n})$ is smooth projective over $\mathcal{O}$ by \cite[Theorem 1.10]{AltmanKleiman}.
 
-For (3), the special fiber $\mathcal{U}_{45, \F_{43^2}}$ is nonempty because the smooth cubic $V_{s, \F_{43^2}}$ contains a two-dimensional family of lines, whereas the loci of lines meeting $\ell_0$, tangent to the smooth conic $Q_0$, or meeting the two points of $Q_0 \cap \{L_w = 0\}$ are proper closed subsets of codimension at least $1$ in $F(V_{s, \F_{43^2}})$. Since $\Delta(R_8) \not\equiv 0 \pmod{43}$, the smooth Weierstrass model $\mathcal{R}_{t_n}$ is the Néron model of $R_{t_n}$ over $\mathcal{O}$, so by the Néron mapping property $f_{45}$ extends uniquely to $\tilde{f}_{45} : \mathcal{F}(\mathcal{V}_{s_n}) \to \mathcal{R}_{t_n}$ agreeing with the rational incidence formula on $\mathcal{U}_{45}$ and hence on $\mathcal{U}_{45, \F_{43^2}}$. By $A_5$-equivariance, the same holds for every $\tilde{f}_{ij}$; since $\mathcal{R}_{t_n}[2]$ is finite étale over $\mathcal{O}$ ($43 \neq 2$), the triangle identity $\tilde{f}_{ij} + \tilde{f}_{jk} + \tilde{f}_{ki} \in \mathcal{R}_{t_n}[2]$ persists on the special fiber. At $t_0 = w$, $c_\kappa \in \Z_{43}^\times$ and $\Delta(E) \in \Z_{43}^\times$ give $\mathcal{R}_w \xrightarrow{\sim} \mathcal{E}$ over $\Z_{43}$.
+For (3), work over $\overline{\F}_{43}$ with either marking. Since $s^2=8$, both $\theta=6/(s-1)$ and $\theta+3$ are nonzero. Choose $i^2=-1$ and a root $B$ of $(\theta+3)B^2-2\theta i B-3=0$. The line
+\[
+ b=0,\qquad y=ia,\qquad w_{\mathrm c}=Bx
+\]
+misses $\ell_0$ and lies on the cubic. Indeed, half the cubic on this line is
+$\theta(1+i^2)a^3+(3+2\theta iB-(\theta+3)B^2)ax^2=0$.
+Its projection $b=0$ cuts $Q_0$ in the two distinct roots of
+$(\theta+3)a^2+\theta x^2=0$, both with $L_w=-(\theta+3)a\ne0$.
+This proves geometric nonemptiness of the required open.
+
+Since $\Delta(R_8) \not\equiv 0 \pmod{43}$, the smooth Weierstrass model $\mathcal{R}_{t_n}$ is the Néron model of $R_{t_n}$ over $\mathcal{O}$, so by the Néron mapping property $f_{45}$ extends uniquely to $\tilde{f}_{45} : \mathcal{F}(\mathcal{V}_{s_n}) \to \mathcal{R}_{t_n}$ agreeing with the rational incidence formula on $\mathcal{U}_{45}$ and hence on $\mathcal{U}_{45, \F_{43^2}}$. By $A_5$-equivariance, the same holds for every $\tilde{f}_{ij}$; since $\mathcal{R}_{t_n}[2]$ is finite étale over $\mathcal{O}$ ($43 \neq 2$), the triangle identity $\tilde{f}_{ij} + \tilde{f}_{jk} + \tilde{f}_{ki} \in \mathcal{R}_{t_n}[2]$ persists on the special fiber. At $t_0 = w$, $c_\kappa \in \Z_{43}^\times$ and $\Delta(E) \in \Z_{43}^\times$ give $\mathcal{R}_w \xrightarrow{\sim} \mathcal{E}$ over $\Z_{43}$.
 \end{proof}
 
 \subsection{Mod-$17$ tensor functional and fixed-line evaluation}
 
 Let $G = \PSL_2(\F_5) \simeq A_5$ act on the six labels $(\infty, 0, 1, 4, 2, 3)$ (indexed $0, \dots, 5$), where a one-line string $a_0 a_1 a_2 a_3 a_4 a_5$ denotes $j \mapsto a_j$. Let $W$ be the $5$-dimensional augmentation representation of $G$ in the star basis $x_i = e_i - e_5$, with character $\chi(g) = \#\operatorname{Fix}(g) - 1$. The four non-identity conjugacy-class representatives are $h_2 = 013254$, $h_5 = 024153$, $h_5' = 045231$, and $h_3 = 120534$.
 
-For each $h \in G$, let $V_h = \{v \in \overline{\F}_{43}^6 : h F_{\F_{43^2}}(v) = v\}$ be the $\F_{43^2}$-form of the twisted Frobenius $h F_{\F_{43^2}}$. By Galois descent, the $h F_{\F_{43^2}}$-fixed geometric lines of $V_{s, \F_{43^2}}$ correspond bijectively to the two-dimensional $\F_{43^2}$-subspaces of $V_h \cap H_{\mathrm{hyp}}$ lying on the descended cubic. Write $\sigma_{h, i} = \sum_{\Lambda \in \mathrm{Fix}(h F_{\F_{43^2}})} \tilde{f}_{i5}(\Lambda) \in R_8(\F_{43^2})$.
+For each $h \in G$, let $V_h = \{v \in \overline{\F}_{43}^6 : h F_{\F_{43^2}}(v) = v\}$ be the $\F_{43^2}$-form of the twisted Frobenius $h F_{\F_{43^2}}$. By Galois descent, the $h F_{\F_{43^2}}$-fixed geometric lines of $V_{s, \F_{43^2}}$ correspond bijectively to the two-dimensional $\F_{43^2}$-subspaces of $V_h \cap H_{\mathrm{hyp}}$ lying on the descended cubic. Let $\sigma_{h,i}$ be the sum of $\tilde f_{i5}(\Lambda)$ over these lines and put $\sigma_{h,5}=O$. The fixed set is Frobenius-stable, so these sums lie in $R_8(\F_{43^2})$.
 
-Fix the cofactor $e_{\mathrm{cof}} = 324$ ($324 \equiv 1 \pmod{17}$, $324 \equiv 0 \pmod{108}$) and the order-$17$ generator $G_{17} = (13, 26) \in R_8(\F_{43})[17] = R_8(\F_{43^2})[17]$. Write $\log_{17}(e_{\mathrm{cof}} \cdot \sigma_{h,i}) \in \F_{17}$ for the discrete logarithm of $e_{\mathrm{cof}} \cdot \sigma_{h,i}$ base $G_{17}$. Because conjugating $h$ by $k \in G$ transforms the star sums via $\sigma_{khk^{-1}, i} = \sigma_{h, k^{-1}(i)} - \sigma_{h, k^{-1}(5)}$, centralizer invariance restricts the four non-identity logarithm vectors to the shapes $(r_1, r_1, r_2, r_2, 0)$, $(r_3, 0, 0, 0, 0)$, $(r_4, 0, 0, 0, 0)$, and $(r_5, r_5, r_5, 0, 0)$, while $\sigma_{1, i} = O$.
+Fix the cofactor $e_{\mathrm{cof}} = 324$ ($324 \equiv 1 \pmod{17}$, $324 \equiv 0 \pmod{108}$) and the order-$17$ generator $G_{17} = (13, 26) \in R_8(\F_{43})[17] = R_8(\F_{43^2})[17]$. Write $L_{h,i}=\log_{17}(324\cdot\sigma_{h,i})$ in this basis. The triangle identity of Proposition~\ref{prop:spec43} gives
+$\tilde f_{ij}=\tilde f_{i5}-\tilde f_{j5}+t_{ij}$ with $2t_{ij}=0$.
+Conjugation by $k$ can therefore add a multiple of this constant to the difference of two star sums. Multiplication by $324$ kills it, giving
+\[
+ L_{khk^{-1},i}=L_{h,k^{-1}(i)}-L_{h,k^{-1}(5)}.
+\]
+Centralizer invariance restricts the four nonidentity vectors, in the order above, to $(r_1,r_1,r_2,r_2,0)$, $(r_3,0,0,0,0)$, $(r_4,0,0,0,0)$ and $(r_5,r_5,r_5,0)$. The identity vector is zero. The raw identity sums in Table~\ref{tab:det43} are zero by enumeration with the indicated path convention.
+
+In the normalization of (H3) put
+\[
+ c_h=\mathbf{1}_{h=1}-\frac{1+5\chi(h)}{60},
+ \qquad b_{g,i}=\sum_{h\in G}c_h L_{hg,i}.
+\]
+The cup pairing on the Fano surface contributes the factor $4$ in $m_{g,i}(\ell_S)=4b_{g,i}$. Subtracting the inverse surface doubles it to $8$ in the cycle functional \cite[Theorem~3.2(3)]{FanoSelmer}.
 
 \begin{proposition}[Explicit mod-$17$ graph functional]\label{prop:functional43}
 \coverage{absent}
@@ -308,12 +349,12 @@ Fix the cofactor $e_{\mathrm{cof}} = 324$ ($324 \equiv 1 \pmod{17}$, $324 \equiv
 At $q = 43^2 \equiv 13 \pmod{17}$ and $\ell = 17$, the invariant space $\mathcal{I} = (\wedge^3 W \otimes \wedge^2 W)^G$ has dimension $3$, the $300 \times 3$ measurement matrix $m_{g, i}$ (whose rows pair each $g \in G$ and star coordinate $x_i$ with the central-projector-weighted Frobenius action on $\wedge^2(W \oplus W^*)$) has full rank $3$, the graph scaling factor is $(q - 1)^2/10 \equiv 11 \not\equiv 0 \pmod{17}$, and the scaled graph functional of \textup{(H3)} equals $8 \cdot (r_2 + 14 r_3 + 3 r_4 + 10 r_5) \pmod{17}$.
 \end{proposition}
 \begin{proof}
-Constructing an echelon basis of $\mathcal{I}$ by Reynolds averaging over $G$ gives $\dim_{\F_{17}} \mathcal{I} = 3$. Contracting the inverse exterior pairing $P^{-1}$ on $\wedge^2(W \oplus W^*)$ against the central-projector-weighted Frobenius operators $Q_h = \wedge^2 \operatorname{diag}(A_h, q A_h)$ (checked by two independent contraction algorithms, Appendix~\ref{app:verification}) produces the $300 \times 3$ matrix $m_{g, i}$ of rank $3$, expressing the shuffle target $D|_{\mathcal{I}}$ as a linear combination of rows $(5, 7, 15)$ with coefficients $(14, 9, 14) \pmod{17}$. Scaling by the graph factor $(q - 1)^2/10 \equiv 11 \pmod{17}$ and expanding the central weights over all $60$ elements of $G$ via the conjugation law above yields the row $(0, 1, 14, 3, 10) \pmod{17}$, hence $8 \cdot (r_2 + 14 r_3 + 3 r_4 + 10 r_5) \pmod{17}$.
+Constructing an echelon basis of $\mathcal{I}$ by Reynolds averaging over $G$ gives $\dim_{\F_{17}} \mathcal{I} = 3$. Contracting the inverse exterior pairing $P^{-1}$ on $\wedge^2(W \oplus W^*)$ against the central-projector-weighted Frobenius operators $Q_h = \wedge^2 \operatorname{diag}(A_h, q A_h)$ (checked by two independent contraction algorithms, Appendix~\ref{app:verification}) produces the $300 \times 3$ matrix $m_{g, i}$ of rank $3$, expressing the shuffle target $D|_{\mathcal{I}}$ as a linear combination of rows $(5, 7, 15)$ with coefficients $(14, 9, 14) \pmod{17}$. Number rows from zero in lexicographic order of the one-line permutations $g$, then by $i=0,\dots,4$. Scaling by the graph factor $(q - 1)^2/10 \equiv 11 \pmod{17}$ and expanding the central weights over all $60$ elements of $G$ via the conjugation law above yields the row $(0, 1, 14, 3, 10) \pmod{17}$, which evaluates the normalized functional. The cycle functional is therefore $8 \cdot (r_2 + 14 r_3 + 3 r_4 + 10 r_5) \pmod{17}$.
 \end{proof}
 
 \begin{proposition}[Fixed-line counts and sums over $\F_{43^2}$]\label{prop:fixed-lines-43}
 \coverage{absent}
-\uses{prop:spec43}
+\uses{prop:spec43,prop:functional43}
 \evidence{detector43-bundle}
 Over $\F_{43^2} = \F_{43}[s]/(s^2 - 8)$, the twisted fixed-line counts match the Lefschetz trace formula $1 + q^2 - (1 + q)a\chi(h) + \frac{1}{2}(a^2\chi(h)^2 - (a^2 - 2q)\chi(h^2))$ ($q = 1849, a = 14$) on every conjugacy class ($h = 1$ enumerated at $+s$, hence at $-s$ by Frobenius conjugation; $h_2, h_5, h_5', h_3$ enumerated at both $\pm s$), and the cofactor-projected mod-$17$ logarithms at both markings have raw row
 \[
@@ -322,17 +363,17 @@ r = (r_1, r_2, r_3, r_4, r_5) = (9, 1, 8, 9, 0) \pmod{17},
 satisfying all $300$ linear equations $m_{g, i}(\ell_S) = 4 b_{g, i}$ with unique solution $\ell_S = (13, 0, 2) \in \mathcal{I}$ (Table~\ref{tab:det43}).
 \end{proposition}
 \begin{proof}
-Every $\F_{43^2}$-rational line on the descended cubic in $\mathbf{P}(V_h \cap H_{\mathrm{hyp}})$ has a unique $2 \times 5$ reduced row-echelon pivot chart $(p_0, p_1)$ ($0 \le p_0 < p_1 \le 4$), giving a duplicate-free partition. In the main chart $(0, 1)$, iterating over $(a, b) \in \F_{43^2}^2$ and solving the univariate cubic in $c$ visits every point $P = (1, 0, a, b, c)$ on the hyperplane slice $\{X_1 = 0\}$; the polar linear equation $P_{\mathrm{pol}}(P, P, Q) = 0$ eliminates one coordinate of $Q = (0, 1, d, e, f)$, leaving a bivariate quadratic and cubic solved via their degree-$\le 6$ resultant (with direct $x$-scan fallback whenever the resultant vanishes identically or the quadratic degenerates). The remaining nine charts have at most two free coordinates in $Q$ and are solved directly. On every lifted line $\Lambda$, $\tilde{f}_{i5}(\Lambda)$ is evaluated directly when $\Lambda \in \mathcal{U}_{i5, \F_{43^2}}$ and otherwise along a non-degenerate path in the $K_6$ edge graph; the exhaustive run confirms that every line admits a non-degenerate path. By Proposition~\ref{prop:spec43}(3), any alternative path agrees with $\tilde{f}_{i5}(\Lambda)$ up to $2$-torsion, which is annihilated by the cofactor $e_{\mathrm{cof}} = 324$, so the projected mod-$17$ logarithms are path-independent. Two independent exhaustive implementations agree on all four non-identity classes at $+s$ ($13{,}682{,}408$ fixed lines; Appendix~\ref{app:verification}).
+Every $\F_{43^2}$-rational line on the descended cubic in $\mathbf{P}(V_h \cap H_{\mathrm{hyp}})$ has a unique $2 \times 5$ reduced row-echelon pivot chart $(p_0, p_1)$ ($0 \le p_0 < p_1 \le 4$), giving a duplicate-free partition. In the main chart $(0, 1)$, iterating over $(a, b) \in \F_{43^2}^2$ and solving the univariate cubic in $c$ visits every point $P = (1, 0, a, b, c)$ on the hyperplane slice $\{X_1 = 0\}$; the polar linear equation $P_{\mathrm{pol}}(P, P, Q) = 0$ eliminates one coordinate of $Q = (0, 1, d, e, f)$, leaving a bivariate quadratic and cubic solved via their degree-$\le 6$ resultant (with direct $x$-scan fallback whenever the resultant vanishes identically or the quadratic degenerates). The remaining nine charts have at most two free coordinates in $Q$ and are solved directly. On every lifted line $\Lambda$, we evaluate the star coordinate directly when $\Lambda \in \mathcal{U}_{i5, \F_{43^2}}$ and otherwise along a non-degenerate path in the $K_6$ edge graph; the exhaustive run confirms that every line admits a non-degenerate path. By Proposition~\ref{prop:spec43}(3), each such path agrees with $\tilde{f}_{i5}(\Lambda)$ up to $2$-torsion, which is annihilated by the cofactor $e_{\mathrm{cof}} = 324$, so the projected mod-$17$ logarithms are path-independent. Two independent exhaustive implementations agree on all four non-identity classes at $+s$ ($13{,}682{,}408$ fixed lines; Appendix~\ref{app:verification}).
 \end{proof}
 
 \begin{table}[ht]
 \centering
-\caption{Fixed-line counts, cofactor-projected mod-$17$ logarithms ($e_{\mathrm{cof}} = 324$, base $G_{17} = (13, 26)$, transported to $\kappa(G_{17}) = (2, 15) \in E(\F_{43})[17]$), and raw sums $\sigma_{h, i} \in R_8(\F_{43^2})$ (encoded $a_0 + 43 a_1$ for $a_0 + a_1 s$ in the basis $\{1, s\}$; path convention: direct then shortest $K_6$ BFS path). The identity class at $-s$ follows from $+s$ by Frobenius conjugation.}
+\caption{Fixed-line counts, cofactor-projected mod-$17$ logarithms ($e_{\mathrm{cof}} = 324$, base $G_{17} = (13, 26)$, transported to $\kappa(G_{17}) = (2, 15) \in E(\F_{43})[17]$), and raw sums $\sigma^{\mathrm{path}}_{h,i} \in R_8(\F_{43^2})$ (encoded $a_0 + 43 a_1$ for $a_0 + a_1 s$ in the basis $\{1, s\}$; path convention: direct then shortest $K_6$ BFS path). Raw sums can differ from incidence sums by $2$-torsion and give the same projected logarithms. The identity class at $-s$ follows from $+s$ by Frobenius conjugation.}
 \label{tab:det43}
 \footnotesize
 \begin{tabular}{@{}llrrl@{}}
 \toprule
-Marking & Class representative & Fixed lines & $\log_{17}(e_{\mathrm{cof}}\cdot\sigma_{h,0..4})$ & Raw sums $\sigma_{h,0..4} \in R_8(\F_{43^2})$ \\
+Marking & Class representative & Fixed lines & $\log_{17}(e_{\mathrm{cof}}\cdot\sigma_{h,0..4})$ & Raw sums $\sigma^{\mathrm{path}}_{h,0..4} \in R_8(\F_{43^2})$ \\
 \midrule
 $+s$ & $1$   & $3{,}300{,}507$ & $(0, 0, 0, 0, 0)$ & $(O, O, O, O, O)$ \\
 $+s$ & $h_2$ & $3{,}401{,}755$ & $(9, 9, 1, 1, 0)$ & $((732,505),(732,505),(13,26),(13,26),O)$ \\
@@ -363,7 +404,7 @@ with scaled value $8 \cdot 4 \equiv 15 \pmod{17}$ at both markings $\pm s$. By P
 \end{proof}
 
 \begin{remark}[Consistency check on Table~\ref{tab:det43}]\label{rem:outer}
-Every raw sum at $-s$ equals the $\F_{43}$-Frobenius conjugate of the corresponding sum at $+s$, as forced by $\operatorname{Frob}(+s) = -s$. Moreover, the projected logarithms satisfy $r_3 + r_4 = 8 + 9 \equiv 0 \pmod{17}$ and $r_5 = 0$, while the raw sums satisfy $\sigma_{h_5', 0}(+s) = -\operatorname{Frob}(\sigma_{h_5, 0}(+s))$ and $\sigma_{h_3} = O$. These relations match the action of the outer coset $\PGL_2(\F_5) \setminus A_5$, which swaps the two $5$-cycle classes $h_5, h_5'$ and the conjugate markings $\pm s$ while $\operatorname{Frob}$ acts as $+1$ on $R_8(\F_{43^2})[17] = R_8(\F_{43})[17]$.
+Every raw sum at $-s$ equals the $\F_{43}$-Frobenius conjugate of the corresponding sum at $+s$, as forced by $\operatorname{Frob}(+s) = -s$. Moreover, the projected logarithms satisfy $r_3 + r_4 = 8 + 9 \equiv 0 \pmod{17}$ and $r_5 = 0$, while the raw sums satisfy $\sigma^{\mathrm{path}}_{h_5', 0}(+s) = -\operatorname{Frob}(\sigma^{\mathrm{path}}_{h_5, 0}(+s))$ and $\sigma^{\mathrm{path}}_{h_3} = O$. These relations match the action of the outer coset $\PGL_2(\F_5) \setminus A_5$, which swaps the two $5$-cycle classes $h_5, h_5'$ and the conjugate markings $\pm s$ while $\operatorname{Frob}$ acts as $+1$ on $R_8(\F_{43^2})[17] = R_8(\F_{43})[17]$.
 \end{remark}
 
 \section{Bloch--Kato comparison and proof of Theorem~\ref{thm:all-depth}}\label{sec:selmer}
@@ -390,7 +431,7 @@ Let $F$ be a nonarchimedean local field of characteristic zero, $E/F$ an ellipti
 \begin{proof}
 Suppose first that $F$ has residue characteristic $p \neq \ell$. Pass to a finite Galois extension $F'/F$ over which $E$ has either good reduction or split multiplicative reduction; by inflation--restriction in characteristic zero, $H^1(F, V) = H^1(F', V)^{\Gal(F'/F)}$, so it suffices to show $H^1(F', V) = 0$. If $E/F'$ has good reduction, then $V$ is unramified and pure of Frobenius weight $-1$, so $H^0(F', V) = 0$. If $E/F'$ has split multiplicative reduction (a Tate curve), then the monodromy operator $N$ on $V = \Sym^{2m+1} V_\ell(E)(-m)$ has $1$-dimensional kernel $\ker N \simeq \Q_\ell(m + 1)$, on which Frobenius acts by $q_{F'}^{-m-1} \neq 1$; hence $H^0(F', V) = (\ker N)^{\mathrm{Frob}=1} = 0$. By Tate self-duality $V^\vee(1) \simeq V$, we also have $H^2(F', V) \simeq H^0(F', V^\vee(1))^\vee = 0$, so $H^1(F', V) = 0$ by local Euler characteristic.
 
-Now suppose $F/\Q_\ell$ is finite. After a finite base change $F'/F$, $E$ is semistable, so $V$ is potentially semistable with covariant Hodge--Tate weights $\{m, m - 1, \dots, -m - 1\}$. If $E/F'$ has good reduction, $\Dcris(V|_{G_{F'}})$ is pure of Weil weight $-1$, so $\varphi$ has no eigenvalue $1$. If $E/F'$ has split multiplicative reduction, the crystalline Frobenius $\varphi$ on $\Dcris(V|_{G_{F'}}) = (\mathrm{D}_{\mathrm{st}}(V|_{G_{F'}}))^{N=0}$ acts on the $1$-dimensional monodromy kernel by $q_{F'}^{-m-1} \neq 1$. In both cases $\Dcris(V)^{\varphi = 1} = 0$, so $\He(F, V) = \Hf(F, V) = \Hg(F, V)$ by \cite[Corollary 3.8.4]{BlochKato}, of dimension $\dim_{\Q_\ell} \DdR(V)/\mathrm{Fil}^0 = (m + 1)[F : \Q_\ell]$.
+Now suppose $F/\Q_\ell$ is finite. After a finite base change $F'/F$, $E$ is semistable, so $V$ is potentially semistable with covariant Hodge--Tate weights $\{m, m - 1, \dots, -m - 1\}$. If $E/F'$ has good reduction, $\Dcris(V|_{G_{F'}})$ is pure of Weil weight $-1$, so $\varphi$ has no eigenvalue $1$. If $E/F'$ has split multiplicative reduction, the linear iterate $\varphi^{[k_{F'}:\F_\ell]}$ of crystalline Frobenius on $\Dcris(V|_{G_{F'}}) = (\mathrm{D}_{\mathrm{st}}(V|_{G_{F'}}))^{N=0}$ acts on the $1$-dimensional monodromy kernel by $q_{F'}^{-m-1} \neq 1$. In both cases $\Dcris(V)^{\varphi = 1} = 0$, so $\He(F, V) = \Hf(F, V) = \Hg(F, V)$ by \cite[Corollary 3.8.4]{BlochKato}, of dimension $\dim_{\Q_\ell} \DdR(V)/\mathrm{Fil}^0 = (m + 1)[F : \Q_\ell]$.
 \end{proof}
 
 \begin{lemma}[Large mod-$17$ image and global torsion-freeness]\label{lem:big-image-17}
@@ -407,7 +448,7 @@ At the prime $11$, $E$ has multiplicative reduction with $v_{11}(\Delta_E) = 3 \
 For the non-CM elliptic curve $E = 176\mathrm{c}2$, the $\Sym^5$-projected rational $17$-adic Abel--Jacobi map vanishes on algebraically trivial codimension-three cycles on $E^5_{\Qbar}$ and therefore factors through $\Griff^3(E^5_{\Qbar})_{\Q}^{\Sym^5}$.
 \end{lemma}
 \begin{proof}
-Any algebraically trivial codimension-three cycle on $E^5_{\Qbar}$ is pushed forward from a correspondence on a smooth projective curve, whose cohomology has Hodge coniveau at least $2$ (level at most $1$). Because $E$ is non-CM, $\Sym^5 H^1(E)$ is an irreducible Hodge structure of level $5$ with nonzero $(5, 0)$ component, so it admits no nonzero morphism from a Hodge structure of level at most $1$ \cite[Section 1]{Schoen}. Applying the projector $\Pi_{\Sym^5}$ therefore annihilates the Abel--Jacobi image of every algebraically trivial cycle.
+Every algebraically trivial codimension-three cycle on $E^5_{\Qbar}$ is a sum of images of degree-zero divisors under correspondences from smooth projective curves $C$. The relevant Betti map has source $H^1(C)(-2)$, of coniveau two and level one, and target $H^5(E^5)$. Because $E$ is non-CM, $\Sym^5 H^1(E)$ is an irreducible Hodge structure of level $5$ with nonzero $(5, 0)$ component, so it admits no nonzero morphism from a Hodge structure of level at most $1$ \cite[Section 1]{Schoen}. Thus the projected correspondence acts by zero on this cohomology. Comparison with étale cohomology carries this vanishing to the $\ell$-adic map. Over a common field of definition, functoriality of Abel--Jacobi for correspondences now gives zero after projection.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:all-depth}]
@@ -447,6 +488,7 @@ Reversing the rational $3$-isogeny $\phi_0 : E' \to E$ (via its dual $\hat{\phi}
 
 \begin{proposition}[Distinct path-field kernels]\label{prop:twosided-groups}
 \coverage{absent}
+\uses{prop:degree}
 \imports{griffiths-tower-model}
 Under \textup{(H1)}, for every $n \ge 1$, both $S_n^+$ and $S_n^-$ lie inside $M_n = \Q(E'[3^{n+1}])$, and
 \[
@@ -454,7 +496,23 @@ Under \textup{(H1)}, for every $n \ge 1$, both $S_n^+$ and $S_n^-$ lie inside $M
 \]
 \end{proposition}
 \begin{proof}
-Let $\mathcal{B} \le \GL_2(\Z_3)$ be the full inverse image of the mod-$3$ upper-triangular Borel subgroup, consisting of matrices $\bigl(\begin{smallmatrix} a & b \\ 3c & d \end{smallmatrix}\bigr)$ ($a, d \in \Z_3^\times$, $b, c \in \Z_3$). On the forward paths $\mathcal{L}_n^+ \simeq \Z/3^n\Z$, $\mathcal{B}$ acts via $x \mapsto (ax + b)/(3cx + d) \pmod{3^n}$, whose kernel $\mathcal{N}_n^+ \le \mathcal{B}$ consists of matrices that are scalar modulo $3^n$ with $b \equiv 0 \pmod{3^n}$ and $c \equiv 0 \pmod{3^{n-1}}$. Conjugating $\mathcal{B}$ inside $\GL_2(\Q_3)$ by the Atkin--Lehner matrix $W_3 = \bigl(\begin{smallmatrix} 0 & 1 \\ 3 & 0 \end{smallmatrix}\bigr)$ sends $\bigl(\begin{smallmatrix} a & b \\ 3c & d \end{smallmatrix}\bigr)$ to $\bigl(\begin{smallmatrix} d & c \\ 3b & a \end{smallmatrix}\bigr)$, exchanging $\phi_0$ with $\hat{\phi}_0$. The reverse path action on $\mathcal{L}_n^-$ therefore has kernel $\mathcal{N}_n^- = W_3 \mathcal{N}_n^+ W_3^{-1}$, defined by matrices scalar modulo $3^n$ with $b \equiv 0 \pmod{3^{n-1}}$ and $c \equiv 0 \pmod{3^n}$. Both kernels contain the principal congruence subgroup of level $3^{n+1}$, so $S_n^+, S_n^- \subset M_n$. Inside $\mathcal{N}_n^+$, the intersection $\mathcal{N}_n^+ \cap \mathcal{N}_n^-$ imposes the single extra congruence $c \equiv 0 \pmod{3^n}$ (index $3$), giving $[S_n^+ S_n^- : \Q] = [\mathcal{B} : \mathcal{N}_n^+ \cap \mathcal{N}_n^-] = 3 \cdot |H_n^+| = 2 \cdot 3^{3n-1}$.
+Write $\mathcal B$ for the image on $T_3(E')$ in the basis of Proposition~\ref{prop:degree}. Identify the rational Tate modules via $\phi_0$. Since $\phi_0$ kills the first line modulo $3$, the target lattice contains $e_1/3$ and has index $3$ over the original lattice. In its basis $(e_2,e_1/3)$ the dual kernel is the first line modulo $3$, since the dual acts by multiplication by $3$. Thus $g=\bigl(\begin{smallmatrix}a&b\\3c&d\end{smallmatrix}\bigr)$ has target matrix $\bigl(\begin{smallmatrix}d&c\\3b&a\end{smallmatrix}\bigr)$. The two path actions modulo $3^n$ are
+\[
+ +:\ x\longmapsto\frac{c+dx}{a+3bx},
+ \qquad -:\ x\longmapsto\frac{b+ax}{d+3cx}.
+\]
+Both give the full transitive group of Proposition~\ref{prop:degree}, yielding the asserted path and normal closure degrees. Testing $0,1,-1$ as before gives the respective kernels in $\mathcal B$.
+\[
+\begin{aligned}
+ \mathcal N_n^+ &: \quad a\equiv d,\quad c\equiv0\pmod{3^n},\qquad b\equiv0\pmod{3^{n-1}},\\
+ \mathcal N_n^- &: \quad a\equiv d,\quad b\equiv0\pmod{3^n},\qquad c\equiv0\pmod{3^{n-1}}.
+\end{aligned}
+\]
+Both contain the principal congruence subgroup of level $3^{n+1}$, so $S_n^\pm\subset M_n$. Inside $\mathcal N_n^+$ the intersection imposes just $b\equiv0\pmod{3^n}$. The upper unipotents with $b=0,3^{n-1},2\cdot3^{n-1}$ represent the three cosets, also for $n=1$. Hence
+\[
+ [S_n^+S_n^-:\Q]=[\mathcal B:\mathcal N_n^+\cap\mathcal N_n^-]
+ =3|H_n^+|=2\cdot3^{3n-1}.
+\]
 \end{proof}
 
 \begin{theorem}[Two-sided odd-depth squareclass independence]\label{thm:twosided}
@@ -464,17 +522,17 @@ Let $\mathcal{B} \le \GL_2(\Z_3)$ be the full inverse image of the mod-$3$ upper
 Assume \textup{(H1)} and \textup{(H2)}. Let $\mathcal{R} = \{n \ge 1 : n \not\equiv 8 \pmod{14}\}$. Over $M_N$ ($N \ge n$), the reverse layer has full squareclass rank $3^n$ for every $n \in \mathcal{R}$. Moreover, for every odd $n \ge 1$, the union $\mathcal{L}_n^+ \cup \mathcal{L}_n^-$ has full joint squareclass rank $2 \cdot 3^n$.
 \end{theorem}
 \begin{proof}
-By Proposition~\ref{prop:twosided-groups}, both $S_n^+$ and $S_n^-$ lie in $M_N$, and the reverse orientation satisfies the same ordinary-endpoint criterion of Lemma~\ref{lem:endpoint} with initial parameter $z = -11 \in \Z_p$ ($z - 5 = -16$ is a $p$-adic unit for odd $p$). Finite-state enumeration modulo $p^2$ (Appendix~\ref{app:verification}) establishes: (i) at $p = 43$, the reverse status is one for every $n \not\equiv 8 \pmod{14}$; (ii) at $p = 17$ and $p = 107$, the reverse status is absent for every $n \ge 1$, while $17$ ($n \not\equiv 5 \pmod{16}$) and $107$ ($n \equiv 5 \pmod{8}$) together give forward status one for every odd $n$. For odd $n$, eliminating the forward layer first via $p \in \{17, 107\}$ and then the reverse layer via $p = 43$ (since odd $n \not\equiv 8 \pmod{14}$) proves joint rank $2 \cdot 3^n$.
+By Proposition~\ref{prop:twosided-groups}, both $S_n^+$ and $S_n^-$ lie in $M_N$, and the reverse orientation satisfies the same ordinary-endpoint criterion of Lemma~\ref{lem:endpoint} with initial parameter $z = -11 \in \Z_p$ ($z - 5 = -16$ is a $p$-adic unit for odd $p$). Finite-state enumeration modulo $p^2$ (Appendix~\ref{app:verification}) establishes: (i) at $p = 43$, the reverse status is one for every $n \not\equiv 8 \pmod{14}$; (ii) at $p = 17$ and $p = 107$, the reverse status is absent for every $n \ge 1$, while for odd $n$ the primes $17$ ($n \not\equiv 5 \pmod{16}$) and $107$ ($n \equiv 5 \pmod{8}$) together give forward status one. For odd $n$, eliminating the forward layer first via $p \in \{17, 107\}$ and then the reverse layer via $p = 43$ (since odd $n \not\equiv 8 \pmod{14}$) proves joint rank $2 \cdot 3^n$.
 \end{proof}
 
 \section{Conclusion and open problems}\label{sec:conclusion}
 
 The main structural lesson of this construction is the division of labor between a single period-one fixed point of the modular correspondence and finite-state valuation witnesses: one returning residue at $p = 43$ supplies a local detector for every forward depth $n \ge 1$ once the transport edge product splits locally, while ordinary-prime valuation witnesses govern which individual layers and multi-layer unions separate in Kummer theory. Four concrete problems remain open:
 \begin{enumerate}
-\item \emph{All-depth cumulative Kummer rank.} Over $M_N$, Theorem~\ref{thm:pair} establishes joint independence at depths $3, 6, 9, 12$ ($551{,}880$ squareclasses) and a uniform lower bound $3^n + 3^{n-1}$ across all depths up to $n$. Does the full cumulative union $\bigcup_{m=1}^{n} \mathcal{L}_m$ have exact $\F_2$-rank $\sum_{m=1}^{n} 3^m$ over $M_n$ for every $n \ge 1$?
+\item \emph{All-depth cumulative Kummer rank.} Over $M_N$, Theorem~\ref{thm:pair} establishes joint independence at depths $3, 6, 9, 12$ ($551{,}880$ squareclasses) and a uniform lower bound $3^n + 3^{n-1}$ across all depths up to $n\ge2$ for $N\ge n$. At depth one the rank is three. Does the full cumulative union $\bigcup_{m=1}^{n} \mathcal{L}_m$ have exact $\F_2$-rank $\sum_{m=1}^{n} 3^m$ over $M_n$ for every $n \ge 1$?
 \item \emph{Reverse-orientation separation and geometric realization.} Three distinct obligations remain on the reverse tower: finding witness primes with reverse status one at $n \equiv 8 \pmod{14}$; separating $\mathcal{L}_n^+ \cup \mathcal{L}_n^-$ jointly at even depths; and constructing and evaluating a nonzero $17$-adic reverse detector at $p = 43$ ($z \equiv -11 \pmod{43}$) with local squareclass splitting before claiming a two-sided Griffiths sum.
 \item \emph{Other elliptic curves with period-one returns.} For which other non-CM elliptic curves over $\Q$ does the $3$-isogeny modular recurrence admit a period-one return prime $p$ with local squareclass splitting and a nonzero mod-$\ell$ Fano detector?
-\item \emph{Higher odd symmetric powers.} Extending the all-depth Griffiths and Selmer strategy to $\Sym^7$ requires an explicit primitive geometric cycle seed on $E^7$ with a computable finite-field Abel--Jacobi detector in weight seven. The seed cannot be a weight-seven analogue of the half-trace $X_t$ in (H3). Let $V$ be the local system $R^1$ of the family $R_t$ and $M_m = H^1(\mathbf{P}^1, j_*\Sym^m V)$ its parabolic cohomology, of rank $2m$ for odd $m$, with $h^{k,k}(M_m) = 2$ for $k = (m+1)/2$. The real involution $F_\infty$ acts on $M_m$ with trace $-2$: it is computed by the fixed-point formula on $\mathbf{P}^1(\mathbf{R})$, where only the two multiplicative fibres contribute and both have split real nodes. Hence $F_\infty = -1$ on the $(k,k)$-part, whereas the class of a cycle defined over $\mathbf{R}(t)$ satisfies $F_\infty = (-1)^k$ \cite[Section~1]{Deligne}. For $m = 5$ the signs agree, as (H3) requires. For $m \equiv 3 \pmod 4$ they disagree, so any cycle over $\Q(t)$ on the $\Sym^m$ component of $R_t^m$ has zero class in $M_m$ and therefore a torsion normal function, and its Abel--Jacobi image at $t = w$ is torsion. A weight-seven seed must come from a cycle on a different base, from a cycle defined only over an imaginary constant field, or from an isolated cycle on $E^7$.
+\item \emph{Higher odd symmetric powers.} Is there a primitive cycle on $E^7$ whose $\Sym^7$ component admits a nonzero finite-field Abel--Jacobi detector in weight seven?
 \end{enumerate}
 
 \appendix
@@ -505,7 +563,7 @@ Statement & Trust category & Computation / search domain & Entry point / script 
 \midrule
 Prop.~\ref{prop:degree}, Prop.~\ref{prop:one}, Cor.~\ref{cor:groups}, Lem.~\ref{lem:amplification}--\ref{lem:alg-triv}, Prop.~\ref{prop:twosided-groups}, Cor.~\ref{cor:optimal-degrees} & Proved in text (with cited imports) & Algebraic and cohomological deductions & Reading \\
 \midrule
-Lem.~\ref{lem:endpoint}, Thm.~\ref{thm:all-kummer}, Thm.~\ref{thm:pair} & Independently reproduced execution & Finite-state multisets $A_p(n) \bmod p^2$ for $p \in \{17, 43, 107, 7057, 479533\}$; cross-checked by midpoint resultants on $60$ pairs & \texttt{make check} (\texttt{certify\_walks.py}, \texttt{verify\_norms.py}) \\
+Lem.~\ref{lem:endpoint}, Thm.~\ref{thm:all-kummer}, Thm.~\ref{thm:pair} & Periodic walks and finite tests & Periodic certificates at $17,43,107$. Independent midpoint tests at depths $1$--$12$ for these primes and $7057,479533$. & \texttt{make check} (\texttt{certify\_walks.py}, \texttt{verify\_norms.py}) \\
 \midrule
 Thm.~\ref{thm:twosided} & Single execution & Two-sided periodic certificates mod $p^2$ at $p \in \{17, 43, 107\}$ & \texttt{make check} (\texttt{verify\_returns.py}) \\
 \midrule
@@ -515,7 +573,7 @@ Prop.~\ref{prop:spec43} & Exact symbolic execution & Characteristic-$0$ identiti
 \midrule
 Prop.~\ref{prop:functional43} & Independently reproduced execution & Full $45 \times 45$ inverse exterior pairing and second-minor contraction mod $17$; $A_5$ conjugacy expansion & \texttt{make check} (\texttt{verify\_local.py}, \texttt{verify\_tensor.py}, \texttt{verify\_raw.py}) \\
 \midrule
-Prop.~\ref{prop:fixed-lines-43}, Thm.~\ref{thm:detector43} & Independently reproduced execution ($+s$); single execution ($-s$) & Exhaustive fixed-line enumeration over $\F_{43^2}$ ($13.68 \times 10^6$ lines across $h_2, h_5, h_5', h_3$) in C/OpenMP and Rust & \texttt{make detector-c}, \texttt{make detector-rust} (\texttt{fano\_enum.c}, \texttt{fano\_verify\_rs.rs}) \\
+Prop.~\ref{prop:fixed-lines-43}, Thm.~\ref{thm:detector43} & Two executions for nonidentity classes at $+s$, C only for identity at $+s$ and nonidentity at $-s$ & Exhaustive fixed-line enumeration over $\F_{43^2}$ ($13.68 \times 10^6$ lines across $h_2, h_5, h_5', h_3$) in C/OpenMP and Rust & \texttt{make detector-c}, \texttt{make detector-rust} (\texttt{fano\_enum.c}, \texttt{fano\_verify\_rs.rs}) \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -538,9 +596,6 @@ S.~Bloch and K.~Kato, \emph{$L$-functions and Tamagawa numbers of motives}, in \
 
 \bibitem{Cremona}
 J.~E. Cremona, \emph{Algorithms for Modular Elliptic Curves}, 2nd ed., Cambridge Univ. Press, 1997.
-
-\bibitem{Deligne}
-P.~Deligne, \emph{Valeurs de fonctions $L$ et p\'eriodes d'int\'egrales}, in: Automorphic Forms, Representations and $L$-Functions, Proc. Sympos. Pure Math. \textbf{33}, Part 2, Amer. Math. Soc., 1979, 313--346.
 
 \bibitem{Kohel}
 D.~Kohel, \emph{Endomorphism rings of elliptic curves over finite fields}, Ph.D. thesis, University of California, Berkeley, 1996.

@@ -52,12 +52,17 @@
     "conventions": [
       {
         "aspect": "Modular recurrence and transport",
-        "matched": "Uses the exact nonbacktracking 3-isogeny cubic g_t(U), initial parameter w = -729/11 (forward) and z = -11 (reverse), full mod-3 Borel image H_n, and edge transport product Delta_v.",
+        "matched": "Uses the exact nonbacktracking 3-isogeny cubic g_t(U), initial parameter w = -729/11 (forward) and z = -11 (reverse), full inverse image of the mod-3 Borel on the Tate module, and edge transport product Delta_v.",
         "requirement": "3-isogeny tower of E = 176c2 with full mod-3 Borel Galois image."
+      },
+      {
+        "aspect": "Path coordinates",
+        "matched": "Use (1,3x) in the source basis and the same normalization in the target basis (e2,e1/3) for the dual isogeny.",
+        "requirement": "The subgroup of order three on each path is the distinguished first line in the corresponding basis."
       }
     ],
-    "pinpoint": "Sections 3 and 4 (DOI 10.5281/zenodo.24886193)",
-    "used": "Path-group structure (H1) and transport squareclass formula (H2) in Propositions prop:degree, prop:twosided-groups and Theorem thm:all-depth."
+    "pinpoint": "Equation (5) and Sections 3 and 4 (DOI 10.5281/zenodo.24886193)",
+    "used": "Vertex invariants in lem:endpoint, path-group structure (H1) and transport squareclass formula (H2) in Propositions prop:degree, prop:twosided-groups and Theorem thm:all-depth."
   },
   "nekovar-geometricity": {
     "citation": "Nekovar",

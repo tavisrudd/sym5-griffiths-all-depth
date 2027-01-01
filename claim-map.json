@@ -113,7 +113,8 @@
     "kind": "proposition",
     "statement_sha256": "d449507c3673404ce3f7882712b2cc281d9e6d29116019df0f0a44d88fd24a7f",
     "uses": [
-      "prop:spec43"
+      "prop:spec43",
+      "prop:functional43"
     ]
   },
   "prop:functional43": {
@@ -162,7 +163,7 @@
       "altman-kleiman"
     ],
     "kind": "proposition",
-    "statement_sha256": "15d40e6e17096199cbec52a8f7a823e32b19aea0cae825f5f77bf9ea6e2338b5",
+    "statement_sha256": "5550c013debecee53376b0aba1ff6a8589662ef4651768ba3c5717fe0b9d95d2",
     "uses": []
   },
   "prop:twosided-groups": {
@@ -174,7 +175,9 @@
     ],
     "kind": "proposition",
     "statement_sha256": "ff5137f2d9c5925f7723e0d48e27bf03d17da55ebbec8646c3679aa2a79aabe8",
-    "uses": []
+    "uses": [
+      "prop:degree"
+    ]
   },
   "thm:all-depth": {
     "coverage": "absent",
